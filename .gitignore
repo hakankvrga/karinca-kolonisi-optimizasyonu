@@ -1,0 +1,10 @@
+# Python önbellek ve geçici dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.vscode/
+
+# Taslak istem (prompt) dosyaları (hocaya gönderilecek repoda görünmemesi için)
+gemini-code-*.md
+yeni.md
